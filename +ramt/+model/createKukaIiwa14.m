@@ -1,0 +1,9 @@
+function model = createKukaIiwa14()
+
+    tree = loadrobot( ...
+        "kukaIiwa14", ...
+        DataFormat="column", ...
+        Gravity=[0 0 -9.81]);
+
+    model = ramt.model.RigidBodyTreeModel(tree);
+end
